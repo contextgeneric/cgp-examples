@@ -1,0 +1,15 @@
+[package]
+name = "cgp-example-shapes"
+version = "0.1.0"
+edition      = { workspace = true }
+license      = { workspace = true }
+repository   = { workspace = true }
+homepage     = { workspace = true }
+categories   = { workspace = true }
+description  = "Operations over the shapes of an enum, each sent to the implementation of its variant."
+authors      = { workspace = true }
+rust-version = { workspace = true }
+keywords     = { workspace = true }
+
+[dependencies]
+cgp = { workspace = true }

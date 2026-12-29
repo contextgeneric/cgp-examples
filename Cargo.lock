@@ -309,6 +309,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "cgp-example-area"
+version = "0.1.0"
+dependencies = [
+ "cgp",
+]
+
+[[package]]
 name = "cgp-example-builder"
 version = "0.1.0"
 dependencies = [
@@ -329,6 +336,20 @@ dependencies = [
 
 [[package]]
 name = "cgp-example-greet"
+version = "0.1.0"
+dependencies = [
+ "cgp",
+]
+
+[[package]]
+name = "cgp-example-notifier"
+version = "0.1.0"
+dependencies = [
+ "cgp",
+]
+
+[[package]]
+name = "cgp-example-shapes"
 version = "0.1.0"
 dependencies = [
  "cgp",
