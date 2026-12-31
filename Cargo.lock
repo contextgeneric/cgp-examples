@@ -211,8 +211,7 @@ checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
 [[package]]
 name = "cgp"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ce6b350c1cf7eabca705457f87021dfa1fbcb5f11037cc7ff0bc231140964741"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 dependencies = [
  "cgp-core",
  "cgp-extra",
@@ -221,8 +220,7 @@ dependencies = [
 [[package]]
 name = "cgp-async-macro"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "40e5ae51b899b911147442a1c4b67cddea8de3f40b18437cdae16fc1a2e798f0"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -232,19 +230,16 @@ dependencies = [
 [[package]]
 name = "cgp-base"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "26651c044919d158daa7aa7954e261fa4d143a300e4566e40e84ebb09347b41e"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 dependencies = [
  "cgp-base-types",
  "cgp-component",
- "cgp-macro",
 ]
 
 [[package]]
 name = "cgp-base-extra"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f7be769c79b77e2a1e29a578ffc78cc7cad6776ef99706dabc9e3d73bcea73ec"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 dependencies = [
  "cgp-base",
  "cgp-type",
@@ -253,26 +248,25 @@ dependencies = [
 [[package]]
 name = "cgp-base-types"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a71f473b7fae1dccfbe88aa190352290c3991f52242f953138fc77e6b35f1ed5"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 
 [[package]]
 name = "cgp-component"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a66541013e9a41b0ea2557f4c942a8dc9113323008276e7f880626d19de01e1b"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 
 [[package]]
 name = "cgp-core"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "12182763f179b6adeb9ba0d489d521f797d89a114b122604d868ad14a19a02a8"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 dependencies = [
  "cgp-async-macro",
  "cgp-base",
  "cgp-component",
  "cgp-error",
  "cgp-field",
+ "cgp-log",
+ "cgp-log-extra",
  "cgp-macro",
  "cgp-type",
 ]
@@ -280,8 +274,7 @@ dependencies = [
 [[package]]
 name = "cgp-dispatch"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4fe2120e1ddc54d90b36a14a17340562ad875ee0dc8e88bdec3848ae850f3a98"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 dependencies = [
  "cgp-core",
  "cgp-handler",
@@ -291,11 +284,9 @@ dependencies = [
 [[package]]
 name = "cgp-error"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "64c48d3e7196024d620e526ee26762fa71c0261e32f327b36db05d3611aed783"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 dependencies = [
  "cgp-base-extra",
- "cgp-field",
  "cgp-macro",
  "cgp-type",
 ]
@@ -303,18 +294,16 @@ dependencies = [
 [[package]]
 name = "cgp-error-anyhow"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8c3cc725f39ee2d61334f3b05cf6b0eedeac03aa0d94bb870e06ca22a046c7e5"
+source = "git+https://github.com/contextgeneric/cgp-crates?branch=main#74011bfb0b99ffa43aad526d357a0a73f6e312fa"
 dependencies = [
  "anyhow",
- "cgp-core",
+ "cgp",
 ]
 
 [[package]]
 name = "cgp-error-extra"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "82e658051d08e24bb1e07f1e08f47f7cb14dffea5e9110d1051a69ece6dc94ab"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 dependencies = [
  "cgp-core",
 ]
@@ -370,8 +359,7 @@ dependencies = [
 [[package]]
 name = "cgp-extra"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3deddab5d710099a3a48ab1b477106ca18e5de916ba162447655caf6c9152ac2"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 dependencies = [
  "cgp-core",
  "cgp-dispatch",
@@ -387,8 +375,7 @@ dependencies = [
 [[package]]
 name = "cgp-field"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "92007d515785395598ee13a14eec5ea29b79f676b1adf8158b85e7d97d716721"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 dependencies = [
  "cgp-base-types",
  "cgp-component",
@@ -398,8 +385,7 @@ dependencies = [
 [[package]]
 name = "cgp-field-extra"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fe7dc6502715740ed2192ba80441c9fa97e33b40f3e7fc84ccddf61aac099416"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 dependencies = [
  "cgp-field",
 ]
@@ -407,17 +393,34 @@ dependencies = [
 [[package]]
 name = "cgp-handler"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e6fcace02fd8c13ec825f9d0e426c007758999583576987719188de107db88d9"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 dependencies = [
  "cgp-core",
 ]
 
 [[package]]
+name = "cgp-log"
+version = "0.8.0"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
+dependencies = [
+ "cgp-base-extra",
+ "cgp-macro",
+]
+
+[[package]]
+name = "cgp-log-extra"
+version = "0.8.0"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
+dependencies = [
+ "cgp-base-extra",
+ "cgp-log",
+ "cgp-macro",
+]
+
+[[package]]
 name = "cgp-macro"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "10f0493b83ab856a3f906ca85c16fb5a309e737aaa4e69e0bc4725d54b75868a"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 dependencies = [
  "cgp-macro-lib",
  "syn 2.0.119",
@@ -426,8 +429,7 @@ dependencies = [
 [[package]]
 name = "cgp-macro-core"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "dd31b749396ce3deb60bd6065fe4ff2b1b0b19b4024983b64a65398d1a4c9925"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 dependencies = [
  "itertools",
  "proc-macro2",
@@ -438,8 +440,7 @@ dependencies = [
 [[package]]
 name = "cgp-macro-extra"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a2e66c232209714795356539150ebb1318e74b34aca36d1c22a7fa35443a163c"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 dependencies = [
  "cgp-macro-extra-lib",
  "syn 2.0.119",
@@ -448,8 +449,7 @@ dependencies = [
 [[package]]
 name = "cgp-macro-extra-core"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ae00da280709b157445e58ddd8f5e8670b38c83fb0414494ffe6a88ba6ef3256"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 dependencies = [
  "cgp-macro-core",
  "proc-macro2",
@@ -460,8 +460,7 @@ dependencies = [
 [[package]]
 name = "cgp-macro-extra-lib"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "070e45b0f3d385ad2b7b569cc454716e1b90660da975f800dbbc637cbedeea22"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 dependencies = [
  "cgp-macro-core",
  "cgp-macro-extra-core",
@@ -473,11 +472,9 @@ dependencies = [
 [[package]]
 name = "cgp-macro-lib"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cec78890965b839d97bb1170f80ce81e903ee67a83dd6350f0ee7e342202ac92"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 dependencies = [
  "cgp-macro-core",
- "itertools",
  "proc-macro2",
  "quote",
  "syn 2.0.119",
@@ -486,8 +483,7 @@ dependencies = [
 [[package]]
 name = "cgp-monad"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "59984f44c7f9b5d9c6587ac1ce5d7c8b07a5661f562da92be16e54cd71066814"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 dependencies = [
  "cgp-core",
  "cgp-handler",
@@ -496,8 +492,7 @@ dependencies = [
 [[package]]
 name = "cgp-run"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7a30264e7ac9861780b74413700f779cd692da7d5942a80f49f12d0585c36400"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 dependencies = [
  "cgp-core",
 ]
@@ -505,8 +500,7 @@ dependencies = [
 [[package]]
 name = "cgp-runtime"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d32c06ed18cd63444f84850a8643c8ff0be33b4ce97f1c2dda551c2fbc0cafd5"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 dependencies = [
  "cgp-core",
 ]
@@ -514,8 +508,7 @@ dependencies = [
 [[package]]
 name = "cgp-type"
 version = "0.8.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5e33cef89294ef841c7f877ea1c407ffea14535de835061ba83e25239efa5f41"
+source = "git+https://github.com/contextgeneric/cgp?branch=v0.9.0#ab93ca1a18845a78730ef192a7c37f4f8e7a7618"
 dependencies = [
  "cgp-base",
  "cgp-component",

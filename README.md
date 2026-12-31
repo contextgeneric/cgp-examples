@@ -35,14 +35,14 @@ Two crates have a page of their own on the website, which explains the code rath
 
 ## Building
 
-The workspace takes `cgp` and `cgp-error-anyhow` 0.8.0 from crates.io. To build against a local
-change to `cgp` instead, point both crates at a checkout in `../cgp` with a `[patch.crates-io]`
-section in the root `Cargo.toml`:
+The workspace takes `cgp` from its `v0.9.0` branch by Git, and `cgp-error-anyhow` from
+[`cgp-crates`](https://github.com/contextgeneric/cgp-crates) in the same way. The lockfile pins each
+commit. To build against a local change to `cgp` instead, point `cgp` at a checkout in `../cgp` with
+a `[patch]` section in the root `Cargo.toml`:
 
 ```toml
-[patch.crates-io]
-cgp              = { path = "../cgp/crates/main/cgp" }
-cgp-error-anyhow = { path = "../cgp/crates/standalone/error/cgp-error-anyhow" }
+[patch."https://github.com/contextgeneric/cgp"]
+cgp = { path = "../cgp/crates/main/cgp" }
 ```
 
 It needs stable Rust 1.90 or later and uses the 2024 edition. The only tests in the workspace are
