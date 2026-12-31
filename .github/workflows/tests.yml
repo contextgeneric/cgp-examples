@@ -23,9 +23,8 @@ permissions:
 # first-party actions. Each job runs a command the README's Building section
 # lists, on the toolchain `rust-toolchain.toml` pins.
 #
-# The workspace patches `cgp` to the repository's `main` branch by git URL, and
-# the lockfile pins the resolved commit, so the jobs fetch that commit and need
-# network access.
+# The workspace takes `cgp` and its error backend by git URL, and the lockfile
+# pins the resolved commits, so the jobs fetch them and need network access.
 jobs:
   build:
     name: Build
