@@ -8,6 +8,10 @@ members = [
     "transfer",
     "builder",
     "web-app",
+    "area",
+    "notifier",
+    "shapes",
+    "payment-import",
 ]
 
 [workspace.package]
@@ -25,3 +29,4 @@ keywords        = ["cgp"]
 # `cgp`'s `v0.9.0` branch and the backends for it, until `cgp` 0.9.0 is published.
 cgp                 = { git = "https://github.com/contextgeneric/cgp", branch = "v0.9.0" }
 cgp-error-anyhow    = { git = "https://github.com/contextgeneric/cgp-crates", branch = "main" }
+cgp-log-tracing     = { git = "https://github.com/contextgeneric/cgp-crates", branch = "main" }
