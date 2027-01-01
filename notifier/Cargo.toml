@@ -13,3 +13,5 @@ keywords     = { workspace = true }
 
 [dependencies]
 cgp = { workspace = true }
+
+cgp-error-anyhow = { workspace = true }

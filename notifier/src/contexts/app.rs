@@ -1,9 +1,8 @@
 use std::sync::Arc;
 
 use cgp::core::component::{AsDyn, UseDyn};
-use cgp::core::error::{ErrorRaiserComponent, ErrorTypeProviderComponent};
-use cgp::extra::error::RaiseFrom;
 use cgp::prelude::*;
+use cgp_error_anyhow::UseAnyhowError;
 
 use crate::components::{DynNotifier, NotifierComponent};
 use crate::providers::{NotifyByEmail, NotifyBySlack};
@@ -18,10 +17,9 @@ pub struct App {
 
 delegate_components! {
     App {
-        open ErrorRaiserComponent;
+        namespace DefaultNamespace;
 
-        ErrorTypeProviderComponent: UseType<String>,
-        @ErrorRaiserComponent.String: RaiseFrom,
+        @cgp.core.error: UseAnyhowError,
 
         NotifierComponent: UseDyn<Symbol!("notifier")>,
     }

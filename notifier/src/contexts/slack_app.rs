@@ -1,10 +1,9 @@
-use cgp::core::error::ErrorTypeProviderComponent;
 use cgp::prelude::*;
+use cgp_error_anyhow::UseAnyhowError;
 
 use crate::components::NotifierComponent;
 use crate::providers::NotifyBySlack;
 
-/// Wires no raiser, since its notifier raises no error.
 #[derive(HasField)]
 pub struct SlackApp {
     pub slack_channel: String,
@@ -12,7 +11,10 @@ pub struct SlackApp {
 
 delegate_components! {
     SlackApp {
-        ErrorTypeProviderComponent: UseType<String>,
+        namespace DefaultNamespace;
+
+        @cgp.core.error: UseAnyhowError,
+
         NotifierComponent: NotifyBySlack,
     }
 }
