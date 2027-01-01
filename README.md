@@ -36,8 +36,10 @@ read their modules.
 Nothing in `web-app` or `builder` runs. Their value is the wiring they compile, so a successful build
 is most of their verification, and `check_components!` blocks check the rest.
 
-Two crates have a page of their own on the website, which explains the code rather than listing it:
-[`expression`](https://contextgeneric.dev/docs/projects/cgp-examples/expression) and
+Four crates have pages of their own on the website, which explain the code rather than listing it:
+[`notifier`](https://contextgeneric.dev/docs/projects/cgp-examples/notifier),
+[`payment-import`](https://contextgeneric.dev/docs/projects/cgp-examples/payment-import),
+[`expression`](https://contextgeneric.dev/docs/projects/cgp-examples/expression), and
 [`web-app`](https://contextgeneric.dev/docs/projects/cgp-examples/web-app).
 
 ## Building
