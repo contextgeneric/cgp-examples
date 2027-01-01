@@ -1,6 +1,5 @@
-use cgp::core::error::{ErrorRaiserComponent, ErrorTypeProviderComponent};
-use cgp::extra::error::RaiseFrom;
 use cgp::prelude::*;
+use cgp_error_anyhow::UseAnyhowError;
 
 use crate::components::NotifierComponent;
 use crate::providers::NotifyByEmail;
@@ -12,10 +11,9 @@ pub struct EmailApp {
 
 delegate_components! {
     EmailApp {
-        open ErrorRaiserComponent;
+        namespace DefaultNamespace;
 
-        ErrorTypeProviderComponent: UseType<String>,
-        @ErrorRaiserComponent.String: RaiseFrom,
+        @cgp.core.error: UseAnyhowError,
 
         NotifierComponent: NotifyByEmail,
     }

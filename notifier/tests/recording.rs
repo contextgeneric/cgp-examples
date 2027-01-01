@@ -38,7 +38,7 @@ fn a_test_reads_what_the_application_sent() {
         notifier: recorder.clone(),
     };
 
-    assert_eq!(app.notify("ada", "deployed"), Ok("recorded".to_owned()));
+    assert_eq!(app.notify("ada", "deployed").unwrap(), "recorded");
     assert_eq!(
         *recorder.sent.lock().unwrap(),
         [("ada".to_owned(), "deployed".to_owned())],
